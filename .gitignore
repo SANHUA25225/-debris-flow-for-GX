@@ -1,6 +1,9 @@
 # 中间产物目录：年度 NDVI 栅格与运行日志，不入库（保留在本地）
 _work/
 
+# 第七轮 EPSG:32649 工作副本（可由 run_distance_matching.py 重建）
+第七轮_登记偏差评估数据匹配/GX_DF146_Work_EPSG32649.gpkg
+
 # 通用临时文件
 Thumbs.db
 desktop.ini
