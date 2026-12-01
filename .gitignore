@@ -1,0 +1,7 @@
+# 中间产物目录：年度 NDVI 栅格与运行日志，不入库（保留在本地）
+_work/
+
+# 通用临时文件
+Thumbs.db
+desktop.ini
+*.tmp
